@@ -84,6 +84,8 @@
 - Hack
   - Cmd
     - [Ipam Hammer](hack/cmd/ipam-hammer/README.md)
+    - Vm Runner
+      * [DESIGN](hack/cmd/vm-runner/DESIGN.md)
   - Docs
     * [Adding An Api](hack/docs/adding-an-api.md)
   - [Perf](hack/perf/README.md)
