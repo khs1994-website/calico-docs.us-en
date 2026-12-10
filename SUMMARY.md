@@ -52,6 +52,9 @@
   - Images
     - [Rapidclient](e2e/images/rapidclient/README.md)
       * [DESIGN](e2e/images/rapidclient/DESIGN.md)
+  - Pkg
+    - Tests
+      - [Upgrade](e2e/pkg/tests/upgrade/README.md)
   - [Testsets](e2e/testsets/README.md)
 - [Felix](felix/README.md)
   - Bpf Gpl
