@@ -75,6 +75,8 @@
   - Docs
     * [Calc Graph Diagram](felix/docs/calc-graph-diagram.md)
     * [Config Params](felix/docs/config-params.md)
+  - Hack
+    - [Bpf Kernels](felix/hack/bpf-kernels/README.md)
   - [K 8 Sfv](felix/k8sfv/README.md)
     * [Monitoring](felix/k8sfv/monitoring.md)
   - [Nfnetlink](felix/nfnetlink/README.md)
