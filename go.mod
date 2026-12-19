@@ -26,7 +26,6 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.117.1
 	github.com/aws/smithy-go v1.28.13
 	github.com/bits-and-blooms/bitset v1.30.0
-	github.com/buger/jsonparser v1.6.1
 	github.com/cloudflare/cfssl v1.7.2
 	github.com/container-storage-interface/spec v1.14.0
 	github.com/containernetworking/cni v1.3.1
@@ -39,6 +38,7 @@ require (
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/gavv/monotime v0.0.0-20190418164738-30dba4353424
 	github.com/go-logr/logr v1.4.4
+	github.com/go-playground/validator/v10 v10.30.6
 	github.com/gofrs/flock v0.13.2
 	github.com/gogo/googleapis v1.4.1
 	github.com/golang/snappy v1.0.0
@@ -50,7 +50,7 @@ require (
 	github.com/google/nftables v0.3.0
 	github.com/google/safetext v0.1.0
 	github.com/google/uuid v1.6.0
-	github.com/gopacket/gopacket v1.7.3
+	github.com/gopacket/gopacket v1.8.1
 	github.com/gruntwork-io/terratest v1.0.1
 	github.com/hashicorp/go-version v1.9.0
 	github.com/hashicorp/yamux v0.1.2
@@ -218,6 +218,7 @@ require (
 	github.com/bitfield/gotestdox v0.2.2 // indirect
 	github.com/blang/semver/v4 v4.0.0 // indirect
 	github.com/boombuler/barcode v1.1.1 // indirect
+	github.com/buger/jsonparser v1.6.1 // indirect
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/chai2010/gettext-go v1.0.3 // indirect
@@ -268,7 +269,6 @@ require (
 	github.com/go-playground/form v3.1.4+incompatible // indirect
 	github.com/go-playground/locales v0.14.2 // indirect
 	github.com/go-playground/universal-translator v0.18.2 // indirect
-	github.com/go-playground/validator/v10 v10.30.6 // indirect
 	github.com/go-sql-driver/mysql v1.11.0 // indirect
 	github.com/go-task/slim-sprig/v3 v3.0.0 // indirect
 	github.com/go-viper/mapstructure/v2 v2.5.0 // indirect
